@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=WebView Preview
+Exec=example_web_view
+Icon=example_web_view
+Categories=Utility;
+Terminal=false

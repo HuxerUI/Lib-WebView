@@ -1,3 +1,7 @@
+// The integration the CLI last built this shell with and the framework it resolved, so a build from Xcode itself
+// matches the CLI's; Local.xcconfig, included last, overrides them.
+#include? "../../../.huxerui/generated/ios/integration.xcconfig"
+
 PRODUCT_NAME = WebView Preview
 PRODUCT_BUNDLE_IDENTIFIER = org.huxerui.lib.webview.preview
 MARKETING_VERSION = 0.1.0
